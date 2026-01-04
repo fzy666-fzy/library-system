@@ -1,0 +1,30 @@
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# 编译文件
+*.class
+*.jar
+*.war
+
+# 日志文件
+*.log
+logs/
+
+# 数据库文件
+*.db
+*.sqlite
+
+# 临时文件
+*.tmp
+*.temp
+
+# Tomcat
+work/
+temp/
+
+# 系统文件
+.DS_Store
+Thumbs.db
