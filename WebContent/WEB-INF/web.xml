@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1"
+         metadata-complete="false">
+
+    <!-- 欢迎页配置 -->
+    <welcome-file-list>
+        <welcome-file>jsp/login.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- 1. 登录Servlet -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <!-- 2. 注册Servlet -->
+    <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>com.servlet.RegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/register</url-pattern>
+    </servlet-mapping>
+
+    <!-- 3. 图书管理Servlet -->
+    <servlet>
+        <servlet-name>BookServlet</servlet-name>
+        <servlet-class>com.servlet.BookServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BookServlet</servlet-name>
+        <url-pattern>/book/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- 4. 管理员用户管理Servlet -->
+    <servlet>
+        <servlet-name>UserManageServlet</servlet-name>
+        <servlet-class>com.servlet.UserManageServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UserManageServlet</servlet-name>
+        <url-pattern>/admin/user/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- 5. 管理员借书登记Servlet -->
+    <servlet>
+        <servlet-name>BorrowServlet</servlet-name>
+        <servlet-class>com.servlet.BorrowServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BorrowServlet</servlet-name>
+        <url-pattern>/admin/borrow</url-pattern>
+    </servlet-mapping>
+
+    <!-- 6. 管理员还书处理Servlet -->
+    <servlet>
+        <servlet-name>ReturnServlet</servlet-name>
+        <servlet-class>com.servlet.ReturnServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ReturnServlet</servlet-name>
+        <url-pattern>/admin/return</url-pattern>
+    </servlet-mapping>
+
+    <!-- 7. 借阅排行榜Servlet -->
+    <servlet>
+        <servlet-name>ReportServlet</servlet-name>
+        <servlet-class>com.servlet.ReportServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ReportServlet</servlet-name>
+        <url-pattern>/admin/report/rank</url-pattern>
+    </servlet-mapping>
+
+    <!-- 8. 读者中心Servlet -->
+    <servlet>
+        <servlet-name>ReaderCenterServlet</servlet-name>
+        <servlet-class>com.servlet.ReaderCenterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ReaderCenterServlet</servlet-name>
+        <url-pattern>/reader/center</url-pattern>
+    </servlet-mapping>
+
+    <!-- 9. 读者自助借阅Servlet -->
+    <servlet>
+        <servlet-name>ReaderBorrowServlet</servlet-name>
+        <servlet-class>com.servlet.ReaderBorrowServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ReaderBorrowServlet</servlet-name>
+        <url-pattern>/reader/borrow/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- 10. 读者图书查询Servlet -->
+    <servlet>
+        <servlet-name>ReaderBookQueryServlet</servlet-name>
+        <servlet-class>com.servlet.ReaderBookQueryServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ReaderBookQueryServlet</servlet-name>
+        <url-pattern>/reader/bookQuery</url-pattern>
+    </servlet-mapping>
+
+    <!-- 11. 读者个人信息Servlet -->
+    <servlet>
+        <servlet-name>ReaderInfoServlet</servlet-name>
+        <servlet-class>com.servlet.ReaderInfoServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ReaderInfoServlet</servlet-name>
+        <url-pattern>/reader/info</url-pattern>
+    </servlet-mapping>
+
+    <!-- 12. 读者修改密码Servlet -->
+    <servlet>
+        <servlet-name>ReaderPwdServlet</servlet-name>
+        <servlet-class>com.servlet.ReaderPwdServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ReaderPwdServlet</servlet-name>
+        <url-pattern>/reader/pwd</url-pattern>
+    </servlet-mapping>
+
+    <!-- 13. 管理员首页Servlet（新增） -->
+    <servlet>
+        <servlet-name>AdminMainServlet</servlet-name>
+        <servlet-class>com.servlet.AdminMainServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AdminMainServlet</servlet-name>
+        <url-pattern>/admin/main</url-pattern>
+    </servlet-mapping>
+
+</web-app>

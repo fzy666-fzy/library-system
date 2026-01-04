@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "宋体", "Microsoft YaHei", Arial, sans-serif;
+}
+body {
+    background-color: #f5f5f5;
+    font-size: 14px;
+}
+/* 登录/注册表单样式 */
+.form-container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666;
+    font-weight: bold;
+}
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.form-group input:focus, .form-group select:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+.btn:hover {
+    background: #45a049;
+}
+.btn-secondary {
+    background: #666;
+}
+.btn-secondary:hover {
+    background: #555;
+}
+.btn-warning {
+    background: #ff9800;
+}
+.btn-warning:hover {
+    background: #e68a00;
+}
+.btn-danger {
+    background: #f44336;
+}
+.btn-danger:hover {
+    background: #d32f2f;
+}
+.form-footer {
+    text-align: center;
+    margin-top: 15px;
+    color: #666;
+}
+.form-footer a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+.form-footer a:hover {
+    text-decoration: underline;
+}
+/* 顶部导航栏/侧边栏样式 */
+.header {
+    background: #333;
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.header a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    transition: background 0.3s;
+}
+.header a:hover {
+    background: rgba(255,255,255,0.1);
+}
+.sidebar {
+    width: 200px;
+    background: #fff;
+    height: calc(100vh - 56px);
+    float: left;
+    padding: 20px 0;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+    position: fixed;
+    overflow-y: auto;
+}
+.sidebar a {
+    display: block;
+    padding: 12px 20px;
+    color: #333;
+    text-decoration: none;
+    margin-bottom: 2px;
+    border-left: 4px solid transparent;
+    transition: all 0.3s;
+}
+.sidebar a:hover {
+    background: #f5f5f5;
+    border-left-color: #4CAF50;
+    color: #4CAF50;
+}
+.sidebar a.active {
+    background: #f0f0f0;
+    border-left-color: #4CAF50;
+    color: #4CAF50;
+    font-weight: bold;
+}
+.content {
+    margin-left: 200px;
+    padding: 20px;
+    min-height: calc(100vh - 56px);
+    background: #f9f9f9;
+}
+/* 表格样式 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+th {
+    background: #f5f5f5;
+    padding: 12px 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+}
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+tr:hover {
+    background: #f9f9f9;
+}
+/* 统计卡片 */
+.stat-card {
+    width: 200px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+}
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.card-title {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.card-value {
+    font-size: 28px;
+    color: #4CAF50;
+    font-weight: bold;
+}
+/* 消息提示 */
+.alert {
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+.alert-success {
+    background: #dff0d8;
+    color: #3c763d;
+    border: 1px solid #d6e9c6;
+}
+.alert-error {
+    background: #f2dede;
+    color: #a94442;
+    border: 1px solid #ebccd1;
+}
+.alert-info {
+    background: #d9edf7;
+    color: #31708f;
+    border: 1px solid #bce8f1;
+}
+/* 按钮组 */
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.button-group .btn {
+    flex: 1;
+}
+/* 分页 */
+.pagination {
+    text-align: center;
+    margin-top: 20px;
+}
+.pagination a, .pagination span {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 3px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #333;
+    text-decoration: none;
+}
+.pagination a:hover {
+    background: #f5f5f5;
+}
+.pagination .active {
+    background: #4CAF50;
+    color: #fff;
+    border-color: #4CAF50;
+}
+/* 移动设备适配 */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        float: none;
+    }
+    .content {
+        margin-left: 0;
+        padding: 15px;
+    }
+    .stat-card {
+        width: 100%;
+    }
+    .form-container {
+        width: 90%;
+        margin: 20px auto;
+    }
+}
